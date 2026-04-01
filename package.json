@@ -1,0 +1,24 @@
+{
+  "name": "nodeproject",
+  "version": "1.0.0",
+  "description": "devtinder",
+  "main": "index.js",
+  "scripts": {
+    "start":"nodemon src/app.js",
+    "dev":"nodemon src/app.js",
+    "sheel":"nodemon src/app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "\t"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript"
+  ],
+  "author": "sheelbhatt",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
